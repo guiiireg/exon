@@ -1,0 +1,12 @@
+:root {
+  --color-background: #0f182a;
+  --color-heading: #b1b3be;
+  --color-text: #6f788a;
+  --color-text-strong: #e3ecfe;
+  --font-primary: "Roboto", sans-serif;
+  --font-size-h2: 30px;
+  --font-size-h3: 20px;
+  --spacing-sm: 10px;
+  --spacing-md: 20px;
+  --spacing--lg: 30px;
+}

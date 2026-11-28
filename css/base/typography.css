@@ -1,0 +1,30 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--color-heading);
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+}
+
+h3 {
+  font-size: var(--font-size-h3);
+}
+
+h2,
+h3 {
+  margin-left: var(--spacing-md);
+}
+
+p {
+  margin: var(--spacing-md);
+}
+
+strong {
+  color: var(--color-text-strong);
+  font-weight: 700;
+}
