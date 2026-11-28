@@ -28,7 +28,12 @@ ul {
   list-style: none;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   color: #b1b3be;
 }
 
@@ -108,7 +113,8 @@ h3 {
   font-size: 20px;
 }
 
-h2, h3 {
+h2,
+h3 {
   margin-left: 20px;
 }
 
