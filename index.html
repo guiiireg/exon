@@ -20,7 +20,7 @@
     </header>
 
     <main>
-      <section id="about" class="about" aria-labelledby="about-title">
+      <section id="about" class="panel about" aria-labelledby="about-title">
         <div class="about-copy">
           <h2 id="about-title">About me</h2>
           <p>
@@ -54,14 +54,18 @@
         </ul>
       </section>
 
-      <section id="streams-planification">
+      <section
+        id="streams-planification"
+        class="panel schedule"
+        aria-labelledby="schedule-title"
+      >
         <h2 id="schedule-title">Stream Schedule</h2>
+        <p id="schedule-timezone">All times are in CET/CEST (Europe/Paris).</p>
 
-        <table>
-          <caption>
-            Weekly Stream Schedule
-          </caption>
-
+        <table
+          aria-labelledby="schedule-title"
+          aria-describedby="schedule-timezone"
+        >
           <thead>
             <tr>
               <th scope="col">Day</th>
@@ -114,8 +118,6 @@
             </tr>
           </tbody>
         </table>
-
-        <p>All times are in CET/CEST (Europe/Paris).</p>
       </section>
 
       <section id="projects">

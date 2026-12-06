@@ -9,4 +9,5 @@
 @import url("./layout/about.css");
 @import url("./layout/footer.css");
 
+@import url("./components/panel.css");
 @import url("./components/table.css");

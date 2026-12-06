@@ -1,44 +1,52 @@
-table {
-  border: 2px solid rgb(140, 140, 140);
-  border-collapse: collapse;
+.schedule h2 {
+  margin: 0;
+  color: var(--color-text-strong);
+  font-size: clamp(1.875rem, 4vw, 2.75rem);
+  font-weight: 750;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+
+.schedule p {
+  margin: 8px 0 24px;
+  color: #b6c4df;
+}
+
+.schedule table {
+  width: 100%;
+  border: 1px solid #405578;
+  border-radius: 12px;
   border-spacing: 0;
-  font-family: sans-serif;
-  font-size: 0.8rem;
-  letter-spacing: 1px;
-  color: #222;
-  background-color: #fff;
+  overflow: hidden;
+  background-color: #15223a;
+  color: var(--color-text-strong);
+  font-size: clamp(0.875rem, 2vw, 1rem);
+  font-variant-numeric: tabular-nums;
 }
 
-caption {
-  caption-side: bottom;
-  padding: 10px;
-  font-weight: bold;
-  color: var(--color-heading);
-}
-
-thead,
-tfoot {
-  background-color: rgb(228 240 245);
-}
-
-th,
-td {
-  border: 1px solid rgb(160 160 160);
-  padding: 8px 10px;
-}
-
-td:last-of-type {
+.schedule th,
+.schedule td {
+  padding: 10px clamp(6px, 2vw, 20px);
   text-align: center;
 }
 
-tbody > tr:nth-of-type(even) {
-  background-color: rgb(237 238 242);
+.schedule th:first-child {
+  text-align: left;
 }
 
-tfoot th {
-  text-align: right;
+.schedule thead {
+  background-color: #263757;
+  color: #c4d2ec;
 }
 
-tfoot td {
-  font-weight: bold;
+.schedule th {
+  font-weight: 600;
+}
+
+.schedule tbody tr:nth-child(even) {
+  background-color: #1b2a46;
+}
+
+.schedule tbody tr > * {
+  border-top: 1px solid #293754;
 }
