@@ -26,7 +26,9 @@ body::before {
 
   .site-mark,
   .site-header-cta {
-    transition: transform 200ms ease, box-shadow 200ms ease;
+    transition:
+      transform 200ms ease,
+      box-shadow 200ms ease;
   }
 
   .site-brand:hover .site-mark,
