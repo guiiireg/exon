@@ -37,6 +37,15 @@ body::before {
     transform: translateY(-2px);
   }
 
+  .about-copy,
+  .about-socials {
+    animation: panel-reveal 500ms ease-out backwards;
+  }
+
+  .about-socials {
+    animation-delay: 120ms;
+  }
+
   @supports (animation-timeline: view()) and (animation-range: entry) {
     main .panel {
       animation: panel-reveal 1ms ease-out both;
