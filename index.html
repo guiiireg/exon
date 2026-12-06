@@ -160,13 +160,27 @@
         </div>
       </section>
 
-      <section
-        id="projects"
-        class="panel projects"
-        aria-labelledby="projects-title"
-      >
-        <h2 id="projects-title">Projects</h2>
-        <p>During the last few weeks, here are the projects I'm working on.</p>
+      <section id="projects" class="projects" aria-labelledby="projects-title">
+        <div class="projects-heading">
+          <div>
+            <h2 id="projects-title">Recent <span>Projects</span></h2>
+            <p>What I’m building for the Exon community.</p>
+          </div>
+          <fieldset class="project-filters" aria-label="Filter projects">
+            <label>
+              <input type="radio" name="project-filter" value="all" checked />
+              All projects
+            </label>
+            <label>
+              <input type="radio" name="project-filter" value="web" />
+              Websites
+            </label>
+            <label>
+              <input type="radio" name="project-filter" value="bot" />
+              Discord bots
+            </label>
+          </fieldset>
+        </div>
 
         <div
           class="project-row"
@@ -174,20 +188,36 @@
           aria-label="Project cards"
           tabindex="0"
         >
-          <article class="project-card">
+          <article class="project-card project-card--web">
+            <span class="project-category">Website</span>
+            <div
+              class="project-preview project-preview--web"
+              aria-hidden="true"
+            >
+              <span class="preview-dot"></span>
+              <span class="preview-tile">Exon</span>
+              <span class="preview-tile">Streams</span>
+              <span class="preview-tile">Projects</span>
+            </div>
             <h3>Exon - Community Hub</h3>
             <p>
-              Basic website to show who I am on Internet, my content, the links
-              to different apps and how you can help me.
+              A home for my streams, videos, projects, and ways to support my
+              work.
             </p>
           </article>
 
-          <article class="project-card">
+          <article class="project-card project-card--bot">
+            <span class="project-category">Discord bot</span>
+            <div
+              class="project-preview project-preview--bot"
+              aria-hidden="true"
+            >
+              <span>&gt;_</span>
+            </div>
             <h3>Exon - Discord Bot</h3>
             <p>
-              This Discord bot is a basic bot, but its main objective is to be
-              focused on my own server. For now, we only have basic commands, no
-              monney, no xp but it will come later !
+              A bot for my Discord server. It handles basic commands today, with
+              currency and XP features planned.
             </p>
           </article>
         </div>
