@@ -6,6 +6,5 @@
   border: 1px solid #293754;
   border-radius: 20px;
   background:
-    radial-gradient(ellipse at top left, #243659, transparent 70%),
-    #141f35;
+    radial-gradient(ellipse at top left, #243659, transparent 70%), #141f35;
 }
