@@ -1,24 +1,59 @@
+.schedule {
+  border-color: #514266;
+  background:
+    radial-gradient(ellipse at top right, #512b554d, transparent 62%),
+    radial-gradient(ellipse at top left, #273961, transparent 68%),
+    #161e34;
+}
+
+.schedule-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 24px;
+  margin-bottom: clamp(20px, 4vw, 36px);
+}
+
 .schedule h2 {
   margin: 0;
   color: var(--color-text-strong);
-  font-size: clamp(1.875rem, 4vw, 2.75rem);
-  font-weight: 750;
-  line-height: 1.1;
-  letter-spacing: -0.035em;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 850;
+  line-height: 1.05;
+  letter-spacing: -0.045em;
 }
 
-.schedule p {
-  margin: 8px 0 24px;
-  color: #b6c4df;
+.schedule h2 span {
+  color: #e9a1f5;
+}
+
+@supports (background-clip: text) {
+  .schedule h2 span {
+    background: linear-gradient(105deg, #ff9fbb, #e1a3ff 52%, #8addff);
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+.schedule-heading p {
+  margin: 0;
+  padding: 6px 12px;
+  border: 1px solid #625477;
+  border-radius: 999px;
+  background: #281e3a;
+  color: #f0d7ff;
+  font-size: 0.875rem;
+  font-weight: 600;
 }
 
 .schedule table {
   width: 100%;
-  border: 1px solid #405578;
-  border-radius: 12px;
+  border: 1px solid #435373;
+  border-radius: 16px;
   border-spacing: 0;
   overflow: hidden;
-  background-color: #15223a;
+  background: #141d31;
   color: var(--color-text-strong);
   font-size: clamp(0.875rem, 2vw, 1rem);
   font-variant-numeric: tabular-nums;
@@ -26,7 +61,7 @@
 
 .schedule th,
 .schedule td {
-  padding: 10px clamp(6px, 2vw, 20px);
+  padding: 12px clamp(6px, 2.5vw, 24px);
   text-align: center;
 }
 
@@ -35,18 +70,45 @@
 }
 
 .schedule thead {
-  background-color: #263757;
+  background: #222d48;
   color: #c4d2ec;
 }
 
 .schedule th {
-  font-weight: 600;
-}
-
-.schedule tbody tr:nth-child(even) {
-  background-color: #1b2a46;
+  font-weight: 650;
 }
 
 .schedule tbody tr > * {
-  border-top: 1px solid #293754;
+  border-top: 1px solid #303d57;
+}
+
+.schedule tbody tr:hover {
+  background: #202b44;
+}
+
+.schedule time {
+  display: inline-block;
+  min-width: 5ch;
+  padding: 3px clamp(4px, 1.4vw, 12px);
+  border-radius: 8px;
+  background: #253757;
+  color: #d3e2ff;
+  font-weight: 650;
+}
+
+.schedule-weekend {
+  background: #251e37;
+}
+
+.schedule .schedule-weekend tr:hover {
+  background: #332747;
+}
+
+.schedule-weekend tr:first-child > * {
+  border-top-color: #705789;
+}
+
+.schedule-weekend time {
+  background: #433052;
+  color: #f1ceff;
 }

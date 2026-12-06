@@ -8,9 +8,10 @@ body::before {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(ellipse at 12% 15%, #bd216c33, transparent 48%),
-    radial-gradient(ellipse at 90% 25%, #f5bb6333, transparent 45%),
-    radial-gradient(ellipse at 45% 88%, #526cde44, transparent 52%);
+    radial-gradient(ellipse at 12% 15%, #fb718533, transparent 48%),
+    radial-gradient(ellipse at 90% 25%, #fcd34d40, transparent 45%),
+    radial-gradient(ellipse at 32% 65%, #22d3ee29, transparent 48%),
+    radial-gradient(ellipse at 75% 88%, #e879f933, transparent 52%);
   content: "";
 }
 

@@ -7,7 +7,7 @@
 
 .about h2 {
   margin: 0 0 24px;
-  color: var(--color-text-strong);
+  color: var(--color-heading);
   font-size: clamp(3rem, 9vw, 7rem);
   font-weight: 850;
   line-height: 1.05;
@@ -15,12 +15,12 @@
 }
 
 .about h2 span {
-  color: #e9a1f5;
+  color: #7821a7;
 }
 
 @supports (background-clip: text) {
   .about h2 span {
-    background: linear-gradient(105deg, #ff9fbb, #e1a3ff 52%, #8addff);
+    background: linear-gradient(105deg, #a31b61, #7821a7 52%, #155891);
     background-clip: text;
     color: transparent;
   }
@@ -29,12 +29,15 @@
 .about p {
   max-width: 54ch;
   margin: 0 auto;
-  color: #b6c4df;
+  color: var(--color-text);
 }
 
 .about p:first-of-type {
-  color: #d3def3;
   font-size: clamp(1.125rem, 2.4vw, 1.375rem);
+}
+
+.about strong {
+  color: var(--color-heading);
 }
 
 .about p + p {
@@ -56,10 +59,10 @@
   gap: 10px;
   min-height: 48px;
   padding: 10px 24px;
-  border: 1px solid #587097;
+  border: 1px solid #b2a5c5;
   border-radius: 999px;
-  background: #1b2a46;
-  color: var(--color-text-strong);
+  background: #fff;
+  color: #384058;
   font-weight: 700;
   text-decoration: none;
 }
@@ -72,10 +75,15 @@
 }
 
 .about-socials a:hover {
+  border-color: #7821a7;
+}
+
+.about-socials .about-primary:hover {
+  border-color: transparent;
   filter: brightness(1.2);
 }
 
 .about-socials a:focus-visible {
-  outline: 2px solid #b1c8ff;
+  outline: 2px solid #7821a7;
   outline-offset: 3px;
 }

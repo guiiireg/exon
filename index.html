@@ -84,8 +84,10 @@
         class="panel schedule"
         aria-labelledby="schedule-title"
       >
-        <h2 id="schedule-title">Stream Schedule</h2>
-        <p id="schedule-timezone">All times are in CET/CEST (Europe/Paris).</p>
+        <div class="schedule-heading">
+          <h2 id="schedule-title">Stream <span>Schedule</span></h2>
+          <p id="schedule-timezone">Europe/Paris · CET/CEST</p>
+        </div>
 
         <table
           aria-labelledby="schedule-title"
@@ -130,6 +132,8 @@
               <td><time datetime="21:00">21:00</time></td>
             </tr>
 
+          </tbody>
+          <tbody class="schedule-weekend">
             <tr>
               <th scope="row">Saturday</th>
               <td><time datetime="14:00">14:00</time></td>
