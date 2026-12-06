@@ -6,10 +6,15 @@
     <link rel="stylesheet" href="css/main.css" />
   </head>
 
-  <body>
+  <body id="top">
     <header class="site-header">
-      <h1><span class="site-mark" aria-hidden="true">E</span>Exon</h1>
-      <nav aria-label="Main navigation">
+      <h1>
+        <a class="site-brand" href="#top">
+          <span class="site-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span class="site-wordmark">Exon</span>
+        </a>
+      </h1>
+      <nav class="site-desktop-nav" aria-label="Main navigation">
         <ul>
           <li><a href="#about">About me</a></li>
           <li><a href="#streams-planification">Streams</a></li>
@@ -17,6 +22,25 @@
           <li><a href="#stats">Stats</a></li>
         </ul>
       </nav>
+      <a
+        class="site-header-cta"
+        href="https://discord.gg/4wdYWfjj3X"
+        target="_blank"
+        rel="noopener"
+      >
+        Join Discord <span aria-hidden="true">↗</span>
+      </a>
+      <details class="site-mobile-menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="#about">About me</a></li>
+            <li><a href="#streams-planification">Streams</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#stats">Stats</a></li>
+          </ul>
+        </nav>
+      </details>
     </header>
 
     <main>
