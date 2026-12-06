@@ -6,6 +6,7 @@
 @import url("./base/typography.css");
 
 @import url("./layout/header.css");
+@import url("./layout/about.css");
 @import url("./layout/footer.css");
 
 @import url("./components/table.css");
